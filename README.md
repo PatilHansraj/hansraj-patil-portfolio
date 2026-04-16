@@ -1,16 +1,57 @@
-# React + Vite
+# 🌐 Hansraj Patil - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, modern, and professional portfolio website built to showcase my skills, projects, and experience as a **Java Full Stack Developer**.
 
-Currently, two official plugins are available:
+Designed with a focus on simplicity, performance, and a recruiter-friendly user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://your-portfolio.vercel.app
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 👨‍💻 About Me
+
+I am a passionate Full Stack Developer with hands-on experience in building scalable web applications using **Java, MERN Stack, and modern web technologies**.
+
+- Strong in backend development and system design  
+- Experience with real-time applications  
+- Focus on clean code and performance  
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend:**
+- React.js
+- Tailwind CSS
+
+**Backend:**
+- Node.js
+- Express.js
+- Java (Servlets, JSP)
+
+**Database:**
+- MongoDB
+- MySQL
+
+**Tools:**
+- Git
+- VS Code
+- Eclipse
+
+---
+
+## ✨ Features
+
+- Clean and minimal light-themed UI  
+- Fully responsive design  
+- Smooth animations and transitions  
+- Project showcase with hover effects  
+- Resume download functionality  
+- Professional layout and typography  
+
+---
+
