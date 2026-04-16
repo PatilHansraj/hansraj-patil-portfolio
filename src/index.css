@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-accent antialiased overflow-x-hidden selection:bg-accent-brand/20 selection:text-accent-dark font-sans;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-white border border-border shadow-soft;
+  }
+  
+  .glass-card-hover {
+    @apply hover:bg-surface hover:shadow-soft-hover transition-all duration-300;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-accent-light rounded-sm;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-accent;
+}
